@@ -1,0 +1,11 @@
+{
+  "name": "inkverse-blog-platform",
+  "version": "1.0.0",
+  "description": "Multi-Language Blogging Platform with User Ratings",
+  "scripts": {
+    "install-deps": "cd server && npm install",
+    "seed": "cd server && node seed.js",
+    "start": "cd server && node index.js",
+    "dev": "cd server && npm run dev"
+  }
+}
